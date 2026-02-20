@@ -1,0 +1,14 @@
+footer .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 32px;
+    margin: auto;
+
+    font: var(--text-md)
+}
+
+.terms{
+    display: flex;
+    gap: 16px;
+}

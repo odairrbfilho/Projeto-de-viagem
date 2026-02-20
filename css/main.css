@@ -6,12 +6,13 @@ main{
 main div{
     display: grid;
     grid-template-columns:repeat(4, 1fr);
-    padding: 24px;
+    padding-block: 24px;
     box-sizing: border-box;
-    row-gap: 24px;
+    gap: 24px;
 }
 
 main img{
-    width: 286px;
-    height: 286px;
+    width: 100%;    
+    height: auto;   
+    display: block;
 }
