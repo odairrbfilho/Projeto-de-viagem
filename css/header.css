@@ -1,3 +1,7 @@
+header{
+    background-color: var(--surface-color);
+}
+
 .profile{
     display: flex;
     gap: 32px;
